@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+    <style>
+    /* Header */
+ body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #a6c0cb;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #f3f9ff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #f7fbff;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #e67e22;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-box input {
+            padding: 6px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px 0 0 4px;
+        }
+
+        .search-box button {
+            padding: 6px 10px;
+            border: 1px solid #ccc;
+            border-left: none;
+            background-color: #ffffff;
+            color: #fff;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+        }
+
+
+/* Footer */
+ footer {
+            background-color: #a6c0cb;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+ button{
+  border-radius: 2;
+  background-attachment: fixed;
+  backdrop-filter: 0;
+  background-color: #060303;
+
+ } 
+ section{
+    background-color: #ffffff;
+ }
+ p{
+    text-shadow:6;
+ }
+ </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Heaven In Home</div>
+       
+        <nav>
+            <ul>
+                <li><a href="index.html" class="btn">Home</a></li>
+                <li><a href="gallary.html" class="btn">Gallery</a></li>
+                <li><a href="pricing.html" class="btn">Pricing</a></li>
+                 <li><a href="contact.html"class="btn">Contact</a></li>
+                
+                 <li><a href="map.html" class="btn">Map</a></li>
+                
+            </ul>
+        </nav>
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <button>🔍</button>
+        </div>
+    </header>
+    
+    <section class="body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="text-center mb-10">
+      <h1 class="text-black-500 text-3xl font-medium title-font mb-4">Our Interior Design prices</h1>
+      <p class="text">Explore the stylish, functional, and modern interior solutions we offer for every space.</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <!-- Living Room Design -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="Living Room Design" class="object-cover object-center w-full h-full block" src="c:\Users\IIKKS\Downloads\lisa-anna-Ga4U3WylBbU-unsplash.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-black-500 text-xs tracking-widest title-font mb-1">INTERIOR</h3>
+          <h2 class="text-black-500 title-font text-lg font-medium">Living Room Design</h2>
+          <p class="mt-1">Starts at ₹25,000</p>
+        </div>
+      </div>
+      <!-- Modular Kitchen -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="Modular Kitchen" class="object-cover object-center w-full h-full block" src="c:\Users\IIKKS\Downloads\lotus-design-n-print-RwXneIyqxAw-unsplash.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-black-500 text-xs tracking-widest title-font mb-1">INTERIOR</h3>
+          <h2 class="text-black-500 title-font text-lg font-medium">Modular Kitchen</h2>
+          <p class="mt-1">Starts at ₹35,000</p>
+        </div>
+      </div>
+      <!-- Bedroom Styling -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="Bedroom Design" class="object-cover object-center w-full h-full block" src="c:\Users\IIKKS\Downloads\flipnook-r-WEg5FmOrc-unsplash.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-black-500 text-xs tracking-widest title-font mb-1">INTERIOR</h3>
+          <h2 class="text-black-500 title-font text-lg font-medium">Bedroom Styling</h2>
+          <p class="mt-1">Starts at ₹22,000</p>
+        </div>
+      </div>
+      <!-- Office Interiors -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="Office Design" class="object-cover object-center w-full h-full block" src="c:\Users\IIKKS\Downloads\musemind-ux-agency-srTPWPbK0Dg-unsplash.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-black-500 text-xs tracking-widest title-font mb-1">COMMERCIAL</h3>
+          <h2 class="text-black-500 title-font text-lg font-medium">Office Interiors</h2>
+          <p class="mt-1">Starts at ₹40,000</p>
+        </div>
+      </div>
+      <!-- Studio Makeover -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="Studio Design" class="object-cover object-center w-full h-full block" src="c:\Users\IIKKS\Downloads\boitumelo-vk0jtlT3SiE-unsplash.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-black-500 text-xs tracking-widest title-font mb-1">INTERIOR</h3>
+          <h2 class="text-black-500 title-font text-lg font-medium">Studio Makeover</h2>
+          <p class="mt-1">Starts at ₹28,000</p>
+        </div>
+      </div>
+      <!-- Restaurant Interiors -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="Restaurant Interior" class="object-cover object-center w-full h-full block" src="c:\Users\IIKKS\Downloads\glenov-brankovic-e4B5AvA7Jqo-unsplash.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-black-500 text-xs tracking-widest title-font mb-1">COMMERCIAL</h3>
+          <h2 class="text-black-500 title-font text-lg font-medium">Restaurant Interiors</h2>
+          <p class="mt-1">Starts at ₹50,000</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<hr>
+<!--sectionstart-->
+<section class="text-2xl body-font overflow-hidden">
+  <div class="container px-5 py-24 mx-auto">
+    <!--section end-->
+        <div class="flex flex-col text-center w-full mb-20">
+      <h1 class="sm:text-4xl text-3xl font-medium title-font mb-2 text-gray-900">Pricing</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base text-gray-500">Whatever cardigan tote bag tumblr hexagon brooklyn asymmetrical.</p>
+      <div class="flex mx-auto border-2 border-indigo-500 rounded overflow-hidden mt-6">
+        <button class="py-1 px-4 bg-indigo-500 text-white focus:outline-none">Monthly</button>
+        <button class="py-1 px-4 focus:outline-none">Annually</button>
+      </div>
+    </div>
+<div class="p-4 xl:w-1/4 md:w-1/2 w-full">
+  <div class="h-full p-6 rounded-lg border-2 border-gray-300 flex flex-col relative overflow-hidden">
+    <h2 class="text-sm tracking-widest title-font mb-1 font-medium">START</h2>
+    <h1 class="text-5xl text-gray-900 pb-4 mb-4 border-b border-gray-200 leading-none">$20</h1>
+
+    <!-- Feature List -->
+    <p class="flex items-center text-gray-600 mb-2">
+      <span class="w-4 h-4 mr-2 inline-flex items-center justify-center bg-gray-400 text-white rounded-full flex-shrink-0">
+        ✅
+      </span>
+    </p>
+    <!-- Repeat for more features -->
+
+    <!-- Button -->
+    <button class="flex items-center mt-auto text-white bg-gray-400 border-0 py-2 px-4 w-full focus:outline-none hover:bg-gray-500 rounded">
+      premium
+        <svg class="w-4 h-4 ml-auto" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+    </button>
+
+    <!-- Note -->
+    <p class="text-xs text-gray-500 mt-3">Best for individuals starting out.</p>
+  </div>
+</div>
+ <footer>
+        <p>&copy; 2025 Heaven In Home. All rights reserved.</p>
+    </footer>
+
+
+</body>
+</html>

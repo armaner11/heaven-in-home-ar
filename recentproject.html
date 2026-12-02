@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+/*gallary2*/
+    .gallery-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .gallery-heading {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: #444;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .card-description {
+      font-size: 0.95rem;
+      color: #666;
+    }
+    /*gallar2 end */
+
+
+
+     /*header start*/
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top banner */
+    .top-bar {
+      background-color: #16a2ab;
+      color: white;
+      text-align: center;
+      padding: 8px 10px;
+      font-size: 14px;
+    }
+    .top-bar a {
+      color: #fff;
+      font-weight: bold;
+      text-decoration: underline;
+      margin-left: 5px;
+    }
+
+    /* Main navbar */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #ffffff;
+      padding: 10px 40px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #00838f;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links .new-badge {
+      color: red;
+      font-size: 12px;
+      margin-left: 2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+  
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+      }
+      .nav-links, .nav-actions {
+        margin-top: 10px;
+        flex-wrap: wrap;
+      }
+    } 
+    
+    
+    
+    /*header end */
+
+
+
+
+
+     
+     
+
+    </style>
+</head>
+<body>
+    <!--headerstart-->
+<header>
+
+<!-- Navbar -->
+<div class="navbar">
+<!-- Logo -->
+<div class="logo">
+<img src="images/LOL.png" alt="Logo">
+<div>
+<h3>
+<strong  style="color:#60dfff;">HEAVEN</strong><strong style="color:#9c9c9c;">IN HOME</strong><br></h3>
+</div> </div>
+
+<!-- Nav Links -->
+ <div class="nav-links">
+ <a href="index.html">Home</a>
+ <a href="gallary.html" > Gallery </a>
+ <a href="recentproject.html"> Projects</a>
+ <a href="review.html">Reviews</a>
+ <!-- <a href="siteservise.html"> Services</a>-->
+  </div>
+  </div></header>
+<!--HEADER ENDS -->
+
+<!-- Page Header -->
+  <header class="bg-[--main-color] py-8 text-white text-center shadow-md">
+    <h1 class="text-4xl font-bold mb-2">Our Site Services</h1>
+    <p class="text-lg">Explore all the professional services we offer to transform your space beautifully</p>
+  </header>
+
+
+   <!--gallary 2 start-->
+   <header class="bg-[--main-color] py-8 text-white text-center shadow-md"></header>
+   <div class="gallery-container">
+    <h2 class="gallery-heading">Our Recent Projects</h2>
+    <div class="gallery-grid">
+
+      <!-- Project 1 -->
+      <div class="card">
+        <img src="images/1.jpg" alt="Project 1">
+        <div class="card-content">
+          <div class="card-title">Modern Living Room</div>
+          <div class="card-description">A spacious and cozy design with minimalistic elegance.</div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="card">
+        <img src="images/2.jpg" alt="Project 2">
+        <div class="card-content">
+          <div class="card-title">Modular Kitchen</div>
+          <div class="card-description">Functionality and style blended with smart storage solutions.</div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="card">
+        <img src="images/3.jpg" alt="Project 3">
+        <div class="card-content">
+          <div class="card-title">Elegant Bedroom</div>
+          <div class="card-description">A calm and serene bedroom setup with soft tones.</div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="card">
+        <img src="images/4.jpg" alt="Project 4">
+        <div class="card-content">
+          <div class="card-title">Compact Office Space</div>
+          <div class="card-description">Productive and clean workspace tailored for small spaces.</div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="card">
+        <img src="images/5.jpg" alt="Project 5">
+        <div class="card-content">
+          <div class="card-title">Creative Kids Room</div>
+          <div class="card-description">A fun and functional space for kids to play and learn.</div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="card">
+        <img src="images/6.jpg" alt="Project 6">
+        <div class="card-content">
+          <div class="card-title">Rustic Dining Area</div>
+          <div class="card-description">Warm wood tones with contemporary furniture and lighting.</div>
+        </div>
+      </div>
+
+      
+</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!--gallary 2 end-->
+  
+    <footer>
+        <p style="text-align: center;">&copy; 2025 Heaven In Home. All rights reserved.</p>
+    </footer>
+</body>
+</html>

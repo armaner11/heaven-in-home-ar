@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Form - Heaven In Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --main-color: #00838f;
+    }
+      /*header start*/
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top banner */
+    .top-bar {
+      background-color: #16a2ab;
+      color: white;
+      text-align: center;
+      padding: 8px 10px;
+      font-size: 14px;
+    }
+    .top-bar a {
+      color: #fff;
+      font-weight: bold;
+      text-decoration: underline;
+      margin-left: 5px;
+    }
+
+    /* Main navbar */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #ffffff;
+      padding: 10px 40px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #00838f;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links .new-badge {
+      color: red;
+      font-size: 12px;
+      margin-left: 2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .whatsapp-icon {
+      color: #25D366;
+      font-size: 24px;
+    }
+
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+      }
+      .nav-links, .nav-actions {
+        margin-top: 10px;
+        flex-wrap: wrap;
+      }
+    } 
+    
+    
+    
+    /*header end */
+
+
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <!--headerstart-->
+<header>
+
+<!-- Navbar -->
+<div class="navbar">
+<!-- Logo -->
+<div class="logo">
+<img src="images/LOL.png" alt="Logo">
+<div>
+<h3>
+<strong  style="color:#60dfff;">HEAVEN</strong><strong style="color:#9c9c9c;">IN HOME</strong><br></h3>
+</div> </div>
+
+<!-- Nav Links -->
+ <div class="nav-links">
+ <a href="index.html">Home</a>
+ <a href="gallary.html" > Gallery </a>
+ <a href="recentproject.html"> Projects</a>
+ <a href="review.html">Reviews</a>
+ <!-- <a href="siteservise.html"> Services</a>-->
+  </div>
+  </div></header>
+<!--HEADER ENDS -->
+
+
+  <!-- Header -->
+  <header class="bg-[--main-color] py-8 text-white text-center">
+    <h1 class="text-4xl font-bold">Contact Us</h1>
+    <p class="mt-2 text-lg">We’d love to hear from you about your interior project!</p>
+  </header>
+
+  <!-- Contact Form -->
+  <section class="py-12 px-4 max-w-2xl mx-auto bg-white rounded-lg shadow-md mt-10">
+    <form action="submit-form.php" method="POST" class="space-y-6">
+      
+      <!-- Name -->
+      <div>
+        <label for="name" class="block text-sm font-medium">Full Name</label>
+        <input type="text" id="name" name="name" required
+          class="mt-1 w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-[--main-color] focus:border-[--main-color]" />
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-sm font-medium">Email Address</label>
+        <input type="email" id="email" name="email" required
+          class="mt-1 w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-[--main-color] focus:border-[--main-color]" />
+      </div>
+
+      <!-- Phone -->
+      <div>
+        <label for="phone" class="block text-sm font-medium">Phone Number</label>
+        <input type="tel" id="phone" name="phone"
+          class="mt-1 w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-[--main-color] focus:border-[--main-color]" />
+      </div>
+
+      <!-- Message -->
+      <div>
+        <label for="message" class="block text-sm font-medium">Message</label>
+        <textarea id="message" name="message" rows="4"
+          class="mt-1 w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-[--main-color] focus:border-[--main-color]"></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <div>
+        <button type="submit"
+          class="w-full bg-[--main-color] text-white font-semibold py-3 rounded-md hover:bg-[#006d77] transition shadow-md">
+          Submit
+        </button>
+      </div>
+
+    </form>
+  </section>
+
+  <!-- Footer -->
+  
+    <footer>
+        <p style="text-align: center;">&copy; 2025 Heaven In Home. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
